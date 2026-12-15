@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#11141c">
+<title>Rajkumar M — Senior UX & Product Designer | FinTech, Banking, B2B SaaS</title>
+<meta name="description" content="Rajkumar M is a Senior UX and Product Designer in Bengaluru with 9+ years of experience across FinTech, banking, B2B payments, collections and enterprise SaaS.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#10131B;--ink:#141720;--slate:#575F6E;--line:#E3E4DE;--paper:#F6F6F2;--white:#fff;--lime:#C7FF72;--limeink:#2F5A10;--mint:#EAFFD4;--r:20px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font:17px/1.65 "DM Sans",system-ui,sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;text-align:left}
+h1,h2,h3,.logo,.btn,.chip,nav a,.marquee span{font-family:"Manrope",system-ui,sans-serif}
+h1,h2,h3{line-height:1.12;letter-spacing:-.03em;font-weight:800}
+a{color:inherit}
+:focus-visible{outline:3px solid #6B9F1F;outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+.sr{position:absolute;left:-999px}.sr:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:99}
+header{position:sticky;top:0;z-index:20;background:rgba(246,246,242,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:16px}
+.logo{font-size:20px;font-weight:800;text-decoration:none;letter-spacing:-.03em}
+nav ul{display:flex;gap:2px;list-style:none;align-items:center}
+nav a{display:block;padding:9px 14px;border-radius:99px;text-decoration:none;font-weight:600;font-size:15px;color:var(--slate)}
+nav a:hover{background:#fff;color:var(--ink)}
+nav a.cta{background:var(--night);color:var(--lime);margin-left:6px}
+.hero{background:var(--night);color:#fff;padding:64px 0 80px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;width:620px;height:620px;right:-160px;top:-260px;background:radial-gradient(circle,rgba(199,255,114,.2),transparent 66%);pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center;position:relative}
+.tag{display:inline-flex;align-items:center;gap:8px;background:rgba(199,255,114,.12);border:1px solid rgba(199,255,114,.35);color:var(--lime);font-weight:700;font-size:14px;padding:7px 14px;border-radius:99px;margin-bottom:24px}
+.tag:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--lime)}
+.hero h1{font-size:clamp(36px,4.5vw,60px);max-width:15em}
+.hero .lead{margin-top:22px;font-size:19px;line-height:1.6;color:#B9C0CC;max-width:34em}
+.hero .lead b{color:#fff;font-weight:600}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:36px;margin-top:40px;padding-top:28px;border-top:1px solid rgba(255,255,255,.14)}
+.facts b{display:block;font:800 34px/1.1 "Manrope",sans-serif;letter-spacing:-.03em}
+.facts span{font-size:14.5px;color:#9BA3B0;display:block;margin-top:4px;line-height:1.35}
+.photo{position:relative;max-width:410px;justify-self:center;width:100%;margin:0 auto;padding:8px}
+.photo img{width:100%;aspect-ratio:1.12/1;object-fit:cover;object-position:50% 28%;display:block;border-radius:28px;border:1px solid rgba(255,255,255,.16);box-shadow:0 24px 70px rgba(0,0,0,.28)}
+.photo .badge{position:absolute;left:-22px;bottom:34px;background:rgba(255,255,255,.96);color:var(--ink);border-radius:16px;padding:12px 16px;box-shadow:0 18px 40px rgba(0,0,0,.28);max-width:250px}
+.badge b{display:block;font:800 16px "Manrope",sans-serif;letter-spacing:-.02em}.badge span{font-size:14px;color:var(--slate);line-height:1.35;display:block}
+.photo .badge.b2{left:auto;right:-14px;bottom:auto;top:30px;padding:9px 14px;font:700 14px "Manrope",sans-serif;display:flex;gap:8px;align-items:center}
+.b2:before{content:"";width:9px;height:9px;border-radius:50%;background:#58B31A}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 18px;border-radius:99px;font-weight:700;font-size:15px;text-decoration:none;background:var(--lime);color:var(--night);border:1px solid var(--lime);cursor:pointer;transition:transform .2s,background .2s}
+.btn:hover{background:#fff;transform:translateY(-2px)}
+.btn.l{background:transparent;color:#fff;border-color:rgba(255,255,255,.3)}
+.btn.l:hover{background:rgba(255,255,255,.1)}
+.btn.d{background:var(--night);color:var(--lime);border-color:var(--night)}
+.btn.o{background:#fff;color:var(--ink);border-color:var(--line)}
+.marquee{overflow:hidden;background:var(--lime);color:var(--night);padding:14px 0}
+.marquee-track{display:flex;width:max-content;animation:marquee 34s linear infinite}
+.marquee span{font-weight:800;font-size:15px;padding:0 26px;white-space:nowrap}
+.marquee span:after{content:"✳";padding-left:52px}
+@keyframes marquee{to{transform:translateX(-50%)}}
+section.blk{padding:96px 0}
+.sec-h{font-size:clamp(32px,4.4vw,52px);margin-bottom:14px;max-width:16em}
+.sec-p{color:var(--slate);font-size:18px;max-width:38em;margin-bottom:40px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.about h2{font-size:clamp(32px,4.4vw,52px)}
+.about p{margin-top:16px;color:var(--slate);font-size:18px;line-height:1.7}.about p:first-child{margin-top:0}.about p b{color:var(--ink)}
+.hats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:44px}
+.hats div,.how div{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;transition:transform .25s,box-shadow .25s}
+.hats div:hover,.how div:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(16,19,27,.08)}
+.hats b{display:block;font:800 18px "Manrope",sans-serif;letter-spacing:-.02em}.hats span{display:block;font-size:15.5px;color:var(--slate);line-height:1.45;margin-top:4px}
+.how{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.how div{padding:28px}.how h3{font-size:22px;margin-bottom:8px}.how p{color:var(--slate);font-size:17px}
+.how em{display:block;margin-top:14px;font-style:normal;font-weight:700;font-size:15px;color:var(--limeink)}
+.banks{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px}
+.chip{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:14px;font-weight:600;line-height:1.4}
+.chip.g{background:var(--mint);border-color:#D3F0B0;color:var(--limeink)}
+.chip.a{background:#FFF3D1;border-color:#F0D58A}.chip.r{background:#FFE3E0;border-color:#F3B8B1}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.card{position:relative;background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;transition:transform .35s,box-shadow .35s,border-color .25s}
+.card:hover{transform:translateY(-6px);border-color:#A9DE63;box-shadow:0 24px 56px rgba(16,19,27,.12)}
+.card:first-child{grid-column:1/-1;flex-direction:row}
+.card:first-child .th{flex:1.25;aspect-ratio:auto;min-height:320px;background:#E7EBF2}
+.card:first-child .th img{object-fit:contain;padding:14px}.card:first-child .ct{flex:1;justify-content:center}
+.th{aspect-ratio:16/10;background:#E9ECE5;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.th img{width:100%;height:100%;object-fit:contain;object-position:center;display:block;transition:transform .6s;padding:10px;background:#E7EBF2}
+.card:hover .th img{transform:scale(1.04)}
+.th.t{display:grid;place-items:center;padding:28px;color:#fff;text-align:left;background:radial-gradient(circle at 85% 15%,rgba(199,255,114,.25),transparent 36%),linear-gradient(135deg,#1F2C22,#10141B)}
+.th.t b{display:block;font:800 clamp(24px,3vw,34px)/1.15 "Manrope",sans-serif;letter-spacing:-.03em}.th.t span{display:block;margin-top:10px;font-size:16px;color:#C5CCD6}
+.ct{padding:28px;flex:1;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.ct h3{font-size:clamp(24px,2.6vw,32px)}.ct p{color:var(--slate);font-size:17px}
+.ct .tags{display:flex;gap:8px;flex-wrap:wrap}
+.acts{margin-top:auto;padding-top:12px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.go{background:none;border:0;font:700 16px "Manrope",sans-serif;color:var(--limeink);cursor:pointer;padding:0}
+.go:after{content:"";position:absolute;inset:0}
+.demo{position:relative;z-index:2;font-size:14.5px;padding:9px 16px}
+.exp div{display:grid;grid-template-columns:170px 1fr;gap:24px;padding:26px 0;border-top:1px solid var(--line)}
+.exp time{color:var(--slate);font-weight:600;padding-top:3px}
+.exp h3{font-size:21px}.exp p{color:var(--slate);margin-top:6px;max-width:40em}
+.skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:32px}
+.tool-group{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px}.tool-group h3{font-size:21px;margin-bottom:16px}.tool-list{display:flex;flex-wrap:wrap;gap:10px}.tool{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);background:#FAFAF7;border-radius:12px;padding:9px 12px;font-size:14px;font-weight:700}.tool img{width:24px;height:24px;object-fit:contain;flex:0 0 24px;border-radius:6px}.tool-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.gal img{object-fit:contain;background:#F0F2F5;padding:8px;max-height:520px}.gal figure{min-width:0}.gal a{display:block}
+.note{font-size:15px;color:var(--slate)}
+.contact{background:var(--night);color:#fff;padding:96px 0;position:relative;overflow:hidden}
+.contact:after{content:"";position:absolute;width:520px;height:520px;right:-180px;bottom:-340px;border-radius:50%;background:radial-gradient(circle,rgba(199,255,114,.22),transparent 70%)}
+.contact .wrap{position:relative;z-index:1}
+.contact h2{font-size:clamp(34px,5vw,60px);max-width:14em}
+.contact p{color:#B9C0CC;margin:16px 0 30px;font-size:18px}
+.contact .row{display:flex;gap:12px;flex-wrap:wrap}
+.contact .row a{background:#fff;color:var(--night);padding:13px 22px;border-radius:99px;text-decoration:none;font-weight:700;font-size:15.5px;transition:transform .2s,background .2s}
+.contact .row a:hover{background:var(--lime);transform:translateY(-2px)}
+footer{background:var(--night);color:#8E96A3;padding:22px 0;font-size:14px;border-top:1px solid rgba(255,255,255,.1)}
+dialog{border:0;width:100%;max-width:none;height:100%;max-height:none;background:var(--paper);padding:0;overflow:auto;color:var(--ink)}
+dialog::backdrop{background:rgba(16,19,27,.6)}
+.bar{position:sticky;top:0;z-index:5;background:rgba(246,246,242,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;justify-content:space-between;align-items:center;min-height:64px;gap:12px}
+.bar .btn,.dwrap .btn.l{padding:9px 18px;background:#fff;color:var(--ink);border-color:var(--line)}.bar .btn:hover,.dwrap .btn.l:hover{background:var(--mint)}
+.dwrap{max-width:1000px;margin:0 auto;padding:44px 28px 72px;animation:fadeUp .45s both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.case h2{font-size:clamp(34px,5vw,56px)}
+.case .sub{color:var(--slate);font-size:20px;margin:12px 0 22px;max-width:34em}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:26px 0;background:#fff}
+.meta div{padding:14px 18px;border-right:1px solid var(--line);font-size:15.5px}.meta div:last-child{border:0}
+.meta dt{font-size:13.5px;color:var(--slate);font-weight:600}.meta dd{font-weight:700;line-height:1.35;margin-top:2px}
+.tldr{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:32px}
+.tldr div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+.tldr div:nth-child(3){background:var(--mint);border-color:#D3F0B0}
+.tldr h3{font-size:16px;margin-bottom:8px;color:var(--limeink)}.tldr p{font-size:16.5px;line-height:1.55}
+.cover{width:100%;border-radius:16px;border:1px solid var(--line);display:block;margin-bottom:32px}
+.body{display:grid;grid-template-columns:200px 1fr;gap:12px 40px;margin-top:12px}
+.body>h3{font-size:20px;padding-top:2px}.body>div{padding-bottom:26px;max-width:44em}
+.body p+p,.body p+ul,.body ul+p,.body table+p{margin-top:12px}.body ul{padding-left:20px}.body li{margin:5px 0}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{text-align:left;padding:11px 14px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:14px;color:var(--slate)}
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin:10px 0 30px}.gal figure.w{grid-column:1/-1}
+.gal img{width:100%;display:block;border-radius:12px;border:1px solid var(--line)}.gal figcaption{font-size:15px;color:var(--slate);margin-top:8px}
+.viz{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;margin:6px 0 30px;display:grid;gap:14px}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.row>b{min-width:80px;font:800 16px "Manrope",sans-serif}.arr{color:var(--slate)}
+.next{display:flex;justify-content:space-between;gap:12px;margin-top:28px;border-top:1px solid var(--line);padding-top:26px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1)}.reveal.in-view{opacity:1;transform:none}
+@media(max-width:900px){.hero .wrap,.about{grid-template-columns:1fr;gap:44px}.photo{justify-self:center;max-width:410px}.photo .badge{left:12px}.photo .badge.b2{right:12px}.hats,.how,.grid,.tldr{grid-template-columns:1fr}.card:first-child{flex-direction:column}.card:first-child .th{min-height:0;aspect-ratio:16/10}.meta{grid-template-columns:1fr 1fr}.meta div{border-bottom:1px solid var(--line)}.body{grid-template-columns:1fr;gap:4px}.exp div{grid-template-columns:1fr;gap:4px}.gal{grid-template-columns:1fr}section.blk{padding:68px 0}.hero{padding:48px 0 64px}nav ul li:not(:last-child){display:none}.facts{gap:24px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="sr" href="#work">Skip to work</a>
+<header><div class="wrap"><a class="logo" href="#top">Rajkumar M</a>
+<nav aria-label="Main"><ul><li><a href="#about">About</a></li><li><a href="#how">How I work</a></li><li><a href="#work">Work</a></li><li><a href="#experience">Experience</a></li><li><a href="#tools">Tools</a></li><li><a class="cta" href="#contact">Contact</a></li></ul></nav></div></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+<div>
+<span class="tag">Open to Senior Product Designer roles · Bengaluru</span>
+<h1>I turn complex banking workflows into products people can finish.</h1>
+<p class="lead">Senior UX and Product Designer with <b>9+ years</b> in FinTech, BFSI and B2B SaaS. Sole UX designer behind Vanghee, VangheeNach and Muladhanam, used by <b>Bank of Maharashtra, City Union Bank and Canara Bank</b>.</p>
+<div class="cta-row"><a class="btn" href="#work">View case studies</a><a class="btn l" href="assets/Rajkumar_M_Senior_UX_Product_Designer_Resume.pdf" download>Download resume ↓</a><a class="btn l" href="https://demoenach.netlify.app/" target="_blank" rel="noopener noreferrer">eNACH demo ↗</a><a class="btn l" href="https://b2b.vanghee.com/auth" target="_blank" rel="noopener noreferrer">B2B platform ↗</a></div>
+<div class="facts"><div><b>9+</b><span>years designing<br>digital products</span></div><div><b>9</b><span>banks on the<br>Vanghee platform</span></div><div><b>5</b><span>case studies<br>below</span></div></div>
+</div>
+<div class="photo"><img src="assets/raj.jpg" alt="Portrait of Rajkumar M" width="800" height="800">
+<div class="badge b2">Available to join</div>
+<div class="badge"><b>Rajkumar M</b><span>Sole UX Designer, ThillaiS Analytical Solutions. Bengaluru, India.</span></div></div>
+</div></section>
+<div class="marquee" aria-label="Areas of expertise"><div class="marquee-track" aria-hidden="true">
+<span>Product thinking</span><span>FinTech & BFSI</span><span>B2B payments</span><span>Design systems</span><span>AI-assisted prototyping</span><span>Accessible UX</span>
+<span>Product thinking</span><span>FinTech & BFSI</span><span>B2B payments</span><span>Design systems</span><span>AI-assisted prototyping</span><span>Accessible UX</span>
+</div></div>
+
+<section class="blk" id="about"><div class="wrap">
+<div class="about">
+<div><h2>That's me. Here's how I work.</h2></div>
+<div><p><b>Hi, I'm Raj.</b> Rajkumar M, if we're being formal.</p>
+<p>I started in graphic design in 2015, moved into UX, and for the last few years I have designed products that banks and their business customers use for loans, payments and collections.</p>
+<p>I work directly with CEOs, developers and bank teams. I listen to users and support teams, design the flows and the system, and hand off to developers. On my latest project I built the front end myself with AI tools.</p></div>
+</div>
+<div class="hats">
+<div><b>Listen</b><span>Start with support tickets and complaints</span></div>
+<div><b>Think</b><span>Flows, roles and information architecture</span></div>
+<div><b>Design</b><span>Figma, prototypes and design systems</span></div>
+<div><b>Build</b><span>Angular 18 front end with Claude and Figma Make</span></div>
+<div><b>Hand off</b><span>Specs, tokens and component states</span></div>
+<div><b>Measure</b><span>Name the metric before launch</span></div>
+</div>
+</div></section>
+
+<section class="blk" id="how" style="background:var(--white);padding-top:64px"><div class="wrap">
+<h2 class="sec-h">Five principles behind every product I design.</h2>
+<p class="sec-p">My approach combines user-centered thinking, scalable product experiences, brand consistency and emerging AI capabilities. Each principle is grounded in real product work.</p>
+<div class="how">
+<div><h3>01 · Start where users struggle</h3><p>Before opening Figma, I work with support teams to understand user complaints, recurring friction points and where people drop off. Real problems should shape the design, not assumptions.</p><em>Muladhanam: reduced setup from 10 steps to 3</em></div>
+<div><h3>02 · Give users control over their data</h3><p>In financial products, collecting information isn't enough. Users need to verify, review and correct their data before submitting. I build validation and confirmation into every critical step.</p><em>Muladhanam: IFSC validation and bank/branch confirmation</em></div>
+<div><h3>03 · Design around roles, brands and business needs</h3><p>Makers, Checkers and Admins need role-specific experiences. I create scalable design patterns that adapt to bank workflows and brand guidelines, and contribute to company branding and visual identity.</p><em>Vanghee 2.0: live at 2 banks, adapted for 7 more</em></div>
+<div><h3>04 · Think beyond web</h3><p>I design responsive web and mobile experiences, considering device-specific interactions, navigation, usability and accessibility across different user contexts.</p><em>iHorse: designed mobile and web products for 4 markets</em></div>
+<div><h3>05 · Prototype early. Explore AI. Validate continuously.</h3><p>I use interactive prototypes and AI-assisted workflows to explore ideas, accelerate delivery and bring concepts to life. I also document what remains unvalidated, including accessibility gaps and areas requiring measurement.</p><em>Vanghee eNACH: AI-assisted front-end prototype in Angular 18</em></div>
+</div>
+</div></section>
+
+<section class="blk" id="work"><div class="wrap">
+<h2 class="sec-h">Selected work.</h2>
+<p class="sec-p">Product case studies across banking, B2B payments, collections and enterprise SaaS. Open a project to explore the problem, design decisions and delivery.</p>
+<div class="banks" aria-label="Banks I have designed for"><span class="chip g">Bank of Maharashtra</span><span class="chip g">City Union Bank</span><span class="chip g">Canara Bank</span><span class="chip">Yes Bank</span><span class="chip">ICICI</span><span class="chip">SBM</span><span class="chip">IDFC FIRST</span><span class="chip">IDBI</span><span class="chip">Axis</span><span class="chip">Kotak</span></div>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section class="blk" id="experience" style="background:var(--white)"><div class="wrap">
+<h2 class="sec-h">Experience</h2>
+<p class="sec-p">Graphic design, then UX, then product design for regulated financial products.</p>
+<div class="exp">
+<div><time>2022 – Present</time><section><h3>ThillaiS Analytical Solutions Pvt. Ltd.</h3><p>Product Designer for Vanghee, VangheeNach and Muladhanam. Sole designer, working directly with the CEO, developers and bank partners' guidelines.</p></section></div>
+<div><time>2019 – 2022</time><section><h3>Apptium Technologies</h3><p>UX Designer II and Digital Marketing Designer for US clients; product UX, mobile-responsive experiences, campaign creatives and brand-aligned visual design.</p></section></div>
+<div><time>Dec 2017 – Jun 2019</time><section><h3>iHorse Technologies</h3><p>UI/UX Designer, Pondicherry. Designed web and mobile app experiences for clients in Canada, France and India, including Runster, GeoPics, Doopaadoo, City and Channel Hub, with interaction flows, visual systems and icon sets.</p></section></div>
+
+</div>
+<div class="skills" aria-label="Core capabilities"><span class="chip g">UX strategy</span><span class="chip g">User research</span><span class="chip g">Information architecture</span><span class="chip g">Interaction design</span><span class="chip g">Design systems</span><span class="chip g">Accessibility · WCAG 2.1</span><span class="chip">Wireframing</span><span class="chip">Prototyping</span><span class="chip">Developer handoff</span><span class="chip">Agile · Jira</span><span class="chip">Mobile app UX</span><span class="chip">Brand identity & company branding</span><span class="chip">AI-assisted product prototyping</span></div>
+<p class="note" style="margin-top:22px">Education: Diploma in Mechanical Engineering (DME), Nachiyappa Swamigal Polytechnic.</p>
+</div></section>
+
+<section class="blk" id="tools" style="background:var(--paper)"><div class="wrap">
+<h2 class="sec-h">Tools & design foundations.</h2>
+<p class="sec-p">A practical toolkit for research, interface design, prototyping, collaboration, branding and developer-ready delivery.</p>
+<div class="tool-grid">
+<div class="tool-group"><h3>Design & prototyping</h3><div class="tool-list">
+<span class="tool"><img src="assets/tool-icons/figma.svg" alt="">Figma</span><span class="tool"><img src="assets/tool-icons/adobephotoshop.svg" alt="">Photoshop</span><span class="tool"><img src="assets/tool-icons/adobeillustrator.svg" alt="">Illustrator</span><span class="tool"><img src="assets/tool-icons/adobexd.svg" alt="">Adobe XD</span><span class="tool"><img src="assets/tool-icons/balsamiq.svg" alt="">Balsamiq</span><span class="tool"><img src="assets/tool-icons/invision.svg" alt="">InVision</span><span class="tool"><img src="assets/tool-icons/protopie.svg" alt="">ProtoPie</span></div></div>
+<div class="tool-group"><h3>AI-assisted workflows</h3><div class="tool-list">
+<span class="tool"><img src="assets/tool-icons/claude.svg" alt="">Claude</span><span class="tool"><img src="assets/tool-icons/openai.svg" alt="">ChatGPT</span><span class="tool"><img src="assets/tool-icons/googlegemini.svg" alt="">Gemini</span><span class="tool"><img src="assets/tool-icons/notebooklm.svg" alt="">NotebookLM</span><span class="tool"><img src="assets/tool-icons/lovart.svg" alt="Lovart AI icon">Lovart AI</span><span class="tool"><img src="assets/tool-icons/figma.svg" alt="">Figma Make / AI prototyping</span></div></div>
+<div class="tool-group"><h3>Design systems</h3><div class="tool-list">
+<span class="tool"><img src="assets/tool-icons/salesforce.svg" alt="">Salesforce Lightning</span><span class="tool"><img src="assets/tool-icons/ibm.svg" alt="">IBM Carbon</span><span class="tool"><img src="assets/tool-icons/oracle.svg" alt="">Oracle</span><span class="tool"><img src="assets/tool-icons/materialdesign.svg" alt="">Material Design</span><span class="tool"><img src="assets/tool-icons/figma.svg" alt="">Variables & components</span></div></div>
+<div class="tool-group"><h3>Build & collaboration</h3><div class="tool-list">
+<span class="tool"><img src="assets/tool-icons/html5.svg" alt="">HTML5</span><span class="tool"><img src="assets/tool-icons/css3.svg" alt="">CSS3</span><span class="tool"><img src="assets/tool-icons/javascript.svg" alt="">JavaScript</span><span class="tool"><img src="assets/tool-icons/react.svg" alt="">React</span><span class="tool"><img src="assets/tool-icons/angular.svg" alt="">Angular</span><span class="tool"><img src="assets/tool-icons/visualstudiocode.svg" alt="">VS Code</span><span class="tool"><img src="assets/tool-icons/notion.svg" alt="">Notion</span><span class="tool"><img src="assets/tool-icons/jira.svg" alt="">Jira</span></div></div>
+</div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+<h2>Hiring for a senior product design role? Let's talk.</h2>
+<p>Bengaluru, India. Open to FinTech, BFSI, SaaS and remote roles.</p>
+<div class="row"><a href="mailto:rajkumarm9496@gmail.com">rajkumarm9496@gmail.com</a><a href="tel:+919791868666">+91 97918 68666</a><a href="https://www.linkedin.com/in/rajkumar-m-848091102" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="assets/Rajkumar_M_Senior_UX_Product_Designer_Resume.pdf" download>Resume PDF</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Rajkumar M · Senior UX & Product Designer · Bengaluru, India. Client work is presented without proprietary information.</div></footer>
+<dialog id="dlg" aria-label="Case study"><div class="bar"><div class="wrap"><strong id="dt"></strong><button class="btn l" id="x" type="button">Close ✕</button></div></div><div class="dwrap" id="dc"></div></dialog>
+<script>
+const M='assets/muladhanam/';
+const cases=[
+{id:'muladhanam',t:'Muladhanam',link:['https://muladhanam.com/','Visit live website'],s:'Redesigning how MSMEs submit monthly stock statements to their bank.',
+ meta:[['Role','Sole UX/UI designer, working with the CEO'],['Company','ThillaiS Analytical Solutions'],['Platform','Responsive web'],['Status','Live at Bank of Maharashtra and Canara Bank']],
+ tl:[['Problem','The launched product had no research behind it. Setup took about 10 steps, wrong choices could not be changed, and bad IFSC data got through. Customers gave up, and revenue depends on them submitting.'],['What I did','Collected complaints with the support team, then redesigned onboarding, the one-page statement, validation, e-sign handoff to the banker, and the design system.'],['Result','3-step onboarding, editable entries, IFSC checked before saving, and three ways to give data: manual, Excel or ERP.']],
+ imgs:[['pain-points','Pain points grouped into four themes: setup, data entry, data quality and bank side.',1],['ux-flow','UX flow from customer to banker: onboard, submit, verify.'],['onboarding','Onboarding questionnaire and data method choice.'],['category-mapping','Category mapping: map ERP items once, reuse every month.'],['stock-statement','One-page stock statement with a visible Drawing Power.',1],['submission','Consent and submission success.'],['history','Statement history: submitted, approved, pending, rejected.'],['design-system','Design system: colour, Inter type styles, components.']],
+ sec:[['Research',`<p>I collected customer complaints with the support team and sorted them into four themes: setup, data entry, data quality and the bank side. About 1,000 wrong records had been stored because IFSC was never checked.</p>`],
+ ['Define',`<p>MSME owners must send a stock statement every month, and the product was long, confusing and unforgiving. I framed six how-might-we questions: fewer steps, only relevant fields, self-service fixes, the customer's own data format, stopping bad data early, and faster banker checks.</p>`],
+ ['Flow and wireframes',`<p>Three parts: <b>Onboard</b> (login, OTP, company and loan details, questionnaire), <b>Submit</b> (inventory, creditors, book debts, declarations, DP and documents on one page) and <b>Verify</b> (consent, e-sign, generated cover letter, banker review). I settled logic with stakeholders in Balsamiq before visual design.</p>`],
+ ['Key decisions',`<table><tr><th>Problem</th><th>Decision</th></tr><tr><td>Long setup</td><td>3-step onboarding with a progress stepper</td></tr><tr><td>Irrelevant fields</td><td>A questionnaire shapes the form</td></tr><tr><td>Wrong IFSC</td><td>Verify IFSC and show bank and branch before saving</td></tr><tr><td>Different data habits</td><td>Manual entry, Excel upload or ERP connect, all editable</td></tr><tr><td>Hidden calculation</td><td>DP summary built from inventory, book debts and declarations</td></tr></table>`],
+ ['Handoff',`<p>I documented colour tokens, Inter type styles, a spacing scale and component states, plus an A / A+ / A++ text size control. The handoff guide gives exact values and do and don't rules.</p>`],
+ ['Still to measure',`<p>Wireframes were reviewed with stakeholders. I have not yet measured the redesign. The plan: completion rate, time to submit, support tickets per 100 submissions and IFSC error rate.</p>`]],
+ learn:'Skipping research costs more later. Support teams already know where users struggle. In financial forms, letting people check and correct their data matters as much as making the form short.'},
+
+{id:'vanghee',t:'Vanghee 2.0',link:['https://b2b.vanghee.com/auth','Open B2B platform'],s:'Redesigning a B2B payments platform for multiple banks, with Maker and Checker workflows and a reusable design system.',
+ meta:[['Role','UX/UI designer, existing product redesign'],['Company','ThillaiS Analytical Solutions'],['Platform','Web application'],['Status','Live at City Union Bank and Bank of Maharashtra']],
+ tl:[['Problem','The existing application had an outdated interface, complex onboarding, accessibility gaps and unclear form errors. Each partner bank also had its own branding and guidelines.'],['What I did','Reviewed the product, redesigned onboarding, designed Maker, Checker and Admin workflows, built a Figma design system and adapted it per bank.'],['Result','A consistent UI foundation, live at 2 banks and adapted for 7 more, with prototypes and developer handoff documents.']],
+ imgs:[
+ ['assets/vanghee/01-information-architecture.png','Vanghee B2B information architecture and product structure.',1],
+ ['assets/vanghee/02-flow-maker-bulk-upload.png','Maker workflow: create a payment and upload bulk payment details.',1],
+ ['assets/vanghee/03-flow-checker-review-approve.png','Checker workflow: review payment details and approve or reject.',1],
+ ['assets/vanghee/project-c641010c-5d9e-4772-b5b8-de2d20377795.jpeg','Vanghee B2B product screens and interface overview.',1]
+ ],
+ viz:`<div class="viz" role="img" aria-label="Role workflows: Maker creates, Checker approves, Admin manages statutory payments">
+<div class="row"><b>Maker</b><span class="chip">Create B2B ID</span><span class="arr">→</span><span class="chip">Create payment</span><span class="arr">→</span><span class="chip">Generate invoice</span><span class="arr">→</span><span class="chip">Send invoice</span></div>
+<div class="row"><b>Checker</b><span class="chip">Review payment details</span><span class="arr">→</span><span class="chip g">Approve</span><span class="arr">or</span><span class="chip r">Reject</span></div>
+<div class="row"><b>Admin</b><span class="chip a">GST</span><span class="chip a">Customs duty</span><span class="chip a">ESI</span><span class="chip a">PF</span><span class="chip a">Professional tax</span><span class="chip a">Tax payroll</span></div>
+<div class="row"><b>Live</b><span class="chip g">City Union Bank</span><span class="chip g">Bank of Maharashtra</span></div>
+<div class="row"><b>Adapted</b><span class="chip">Yes Bank</span><span class="chip">ICICI</span><span class="chip">SBM</span><span class="chip">IDFC FIRST</span><span class="chip">IDBI</span><span class="chip">Axis</span><span class="chip">Kotak</span></div>
+<p class="note">Workflow diagram from my case study. Screens are shared in interviews because of bank confidentiality.</p></div>`,
+ sec:[['My role',`<ul><li>Reviewed the existing app and found usability and accessibility issues</li><li>Redesigned onboarding and improved validation and error messages</li><li>Designed Maker and Checker workflows for B2B payments</li><li>Designed Admin workflows for statutory payments</li><li>Built a reusable Figma design system and adapted it for each bank</li><li>Made interactive prototypes and developer handoff documents</li></ul>`],
+ ['Process',`<p>Existing app review, then UX issue audit, wireframes, UI design, Figma prototype and developer handoff. The goal was to improve the experience without changing core business functionality.</p>`],
+ ['Design system',`<p>Components, variants, Auto Layout and Figma Variables. This cut repeated design work and kept bank-specific versions consistent.</p>`],
+ ['Guidelines',`<p>Payment workflows follow NBBL guidelines. I applied WCAG 2.0 considerations: clear hierarchy, readable content, consistent patterns, clear form labels and visible primary actions. Each bank's branding rules were handled in its adaptation.</p>`]],
+ learn:'Understand the existing workflows before redesigning. Role-based products need each role to see only its own job, and a good design system is what makes multi-bank delivery possible.'},
+
+{id:'vanghee-nach',t:'VangheeNach (eNACH)',link:['https://demoenach.netlify.app/','Try live demo'],s:'An add-on service that lets lenders split or postpone a debit instead of letting it bounce.',
+ meta:[['Role','UX/UI design and the complete front end, built with AI tools'],['Company','ThillaiS Analytical Solutions'],['Platform','Demo web app, Angular 18'],['Status','Demo on sample data. No live backend.']],
+ tl:[['Problem','A normal eNACH debit fails when the account is short on the due date. Failed debits build up bounces, NPAs and costly collection calls.'],['What I did','Turned the product features into flows, designed the screens in Figma and Figma Make, and built the front end in Angular 18 with Claude as an assistant.'],['Result','A working demo covering dashboard, setup, mandate registration, collection notifications and customer requests. Impact is expected, not yet measured.']],
+ imgs:[
+ ['assets/enach/screencapture-demoenach-netlify-app-dashboard-2026-12-15-17_35_10.png','eNACH dashboard with mandate and collection status.',1],
+ ['assets/enach/screencapture-demoenach-netlify-app-mandate-emandate-2026-12-15-17_36_49.png','E-Mandate registration and request details.',1],
+ ['assets/enach/screencapture-demoenach-netlify-app-presentation-notification-2026-12-15-17_35_36.png','Collection presentation and notification workflow.',1]
+ ],
+ viz:`<div class="viz" role="img" aria-label="Normal eNACH fails on a short balance; VangheeNach collects part, moves the date or splits">
+<div class="row"><b>Standard</b><span class="chip">Full amount on a fixed date</span><span class="arr">→</span><span class="chip r">Short balance: debit fails</span></div>
+<div class="row"><b>Flexible</b><span class="chip">Due date</span><span class="arr">→</span><span class="chip g">Collect part now</span><span class="chip g">Move the date</span><span class="chip g">Split into parts</span></div>
+<div class="row"><b>Status</b><span class="chip">Initiated</span><span class="chip a">Due</span><span class="chip r">Failed</span><span class="chip g">Collected</span></div>
+<p class="note">Status always carries text, so meaning does not depend on colour alone.</p></div>`,
+ sec:[['My role',`<p>I did the UX/UI design and built the entire front end of the demo with AI tools: reusable form fields, tables, modals, status badges, header and sidebar, with validation, error messages and confirmation steps.</p>`],
+ ['What the demo shows',`<ul><li>Dashboard with monthly volume and the mandate lifecycle</li><li>Company, merchant, location and users with Maker and Checker roles</li><li>E-Mandate, Bulk, Physical and E-Sign requests with status tracking</li><li>Collection notification: pick due mandates, add to a cart, send reminders</li><li>Customer collection request: approve or reject a smaller payment on another date</li><li>Today's collection and downloadable reports</li></ul>`],
+ ['Key decisions',`<ul><li><b>Show the lifecycle as stages</b> from total request to completed, with rejections at the stage they happened. Users see where mandates are stuck.</li><li><b>Group the long form by intent:</b> customer details (who), then NACH request details (how and when).</li><li><b>Put today's work first</b> on the collection screen.</li></ul>`],
+ ['Accessibility',`<p>WCAG 2 was the target. A check of the earlier HTML prototype found gaps I listed to fix: form labels not linked to fields, some clickable items unreachable by keyboard, and low-contrast helper text and green chips. I treat it as in progress, not conformant.</p>`],
+ ['Next',`<p>Close the accessibility gaps, design the borrower-side part-pay and postpone screens, and test with operations users. The profiles come from the product scenario, not interviews.</p>`]],
+ learn:'Payment products must show control clearly: who decides, what gets debited and when. AI tools shorten the path to a working prototype, but accessibility still needs a deliberate check.'},
+
+{id:'apptium',t:'Apptium Technologies',s:'Product UX and digital marketing design for US clients across eCommerce, healthcare, hospitality, retail and logistics.',
+ meta:[['Role','UX Designer II and Digital Marketing Designer'],['Company','Apptium Technologies'],['Period','2019 – 2022'],['Platform','Responsive web, web apps, campaign assets']],
+ tl:[['Problem','Traffic existed but conversion suffered: long onboarding, desktop-first builds, overloaded dashboards, and ads that did not match landing pages.'],['What I did','Ran two tracks: product UX (flows, dashboards, design systems) and marketing design (campaign systems, landing pages, banners, email).'],['Result','Progressive onboarding, a KPI-first dashboard hierarchy, banner production cut to under 4 hours and email production 60% faster.']],
+ img:'apptium.jpg',alt:'Website designs for US clients shown side by side',
+ sec:[['Note on this work',`<p>Client work is under NDA. This case study covers method and outcomes, not proprietary assets. The collage shows public-facing site designs.</p>`],
+ ['Product UX',`<table><tr><th>Before</th><th>After</th></tr><tr><td>15–20 step onboarding</td><td>Progressive 5-step core activation, secondary fields after activation</td></tr><tr><td>100+ data points on a dashboard</td><td>KPI cards, action alerts, filterable tables, reports below the fold</td></tr><tr><td>Late-stage design changes</td><td>Balsamiq, InVision and Zeplin pipeline with full specs</td></tr></table><p>I aligned multi-team design systems with Salesforce Lightning, IBM Carbon and Material foundations, with documented components, tokens and contribution rules.</p>`],
+ ['Digital marketing',`<ul><li>Campaign visual systems: brand guidelines, reusable layouts, social grid planning</li><li>Message-match landing pages: headline mirrors the ad, one CTA, no navigation, mobile-first, A/B variants</li><li>Banner system from a 300×250 master with rules per size, cutting a 2–3 day job to under 4 hours</li><li>Table-based responsive email templates tested in Gmail, Outlook, Apple Mail and Samsung Mail, with 60% less production time</li></ul>`]],
+ learn:'If ad messaging and product UX do not match, users blame the product. Across industries the same principles hold: reduce friction, show progress, surface priority and make the next action obvious.'},
+
+{id:'ihorse',t:'iHorse Technologies',s:'Mobile apps, web experiences and a B2B partner marketplace for international clients.',
+ meta:[['Role','UI/UX designer, end-to-end ownership'],['Company','iHorse Technologies, Pondicherry'],['Period','Dec 2017 – Jun 2019'],['Platform','Web, PWA and mobile apps']],
+ tl:[['Problem','Multiple products serving different needs: running, location-based photo sharing, community discovery, lightweight mobile browsing and B2B partner management.'],['What I did','Took each product from Balsamiq wireframes to InVision prototypes, production UI, icon sets and developer handoff, working remotely with international clients.'],['Result','Five products across mobile, web and PWA experiences. Prototype-first reviews cut approval cycles from about 2 weeks to 3–4 days.']],
+ img:'ihorse.jpg',alt:'Runster, GeoPics, City, Doopaadoo and Channel Hub designs',
+ sec:[['Products and platforms',`<table><tr><th>Product</th><th>Platform</th><th>Link</th></tr><tr><td>Runster</td><td>Mobile App</td><td><a href="https://runster.run/en/" target="_blank" rel="noopener noreferrer">Visit Runster ↗</a></td></tr><tr><td>GeoPics</td><td>Mobile App</td><td><a href="https://play.google.com/store/apps/details?id=com.ashpointltd.geopics&amp;hl=en_IN" target="_blank" rel="noopener noreferrer">Google Play ↗</a></td></tr><tr><td>Doopaadoo</td><td>Website &amp; Mobile App</td><td><a href="https://doopaadoo.com/" target="_blank" rel="noopener noreferrer">Visit Doopaadoo ↗</a></td></tr><tr><td>City (formerly Gushou)</td><td>Mobile App</td><td><a href="https://www.citygo.io/" target="_blank" rel="noopener noreferrer">Website ↗</a> · <a href="https://play.google.com/store/apps/details?id=com.citygoo&amp;hl=en_IN" target="_blank" rel="noopener noreferrer">Google Play ↗</a></td></tr><tr><td>Channel Hub</td><td>Web / PWA</td><td><a href="https://channelhub.net/" target="_blank" rel="noopener noreferrer">Visit Channel Hub ↗</a></td></tr></table>`],
+ ['ChannelHub – B2B partner marketplace',`<p>Designed partner onboarding, dashboards and product listings for a France-based B2B marketplace. Prepared developer-ready assets and specifications in Zeplin.</p>`],
+ ['Working across time zones',`<p>Static mockups over email caused misalignment, so every milestone shipped as a clickable InVision prototype with screen-level comments. Clients gave first feedback without a meeting. Prototype-first became the studio standard.</p>`]],
+ learn:'Context defines good UX. Never copy a pattern without validating the context, performance is a UX feature, and prototypes communicate better than documents.'}
+];
+
+const card={
+muladhanam:{img:M+'stock-statement.jpg',badge:'Live at 2 banks',tags:['10 steps → 3','IFSC verified','3 ways to submit']},
+vanghee:{bg:'#0A6B4B',big:'Maker → Checker → Admin',sub:'Design system adapted for 9 banks',badge:'Live at 2 banks',tags:['Design system','NBBL','WCAG 2.0']},
+'vanghee-nach':{bg:'#1F3A5F',big:'Split. Postpone. Collect.',sub:'Flexible eNACH demo, front end built with AI',badge:'Live demo',tags:['Angular 18','Figma Make','Accessibility audit']},
+apptium:{img:'assets/apptium.jpg',badge:'US clients · NDA',tags:['UX + marketing','Banner time under 4 hrs','Email 60% faster']},
+ihorse:{img:'assets/ihorse.jpg',badge:'Canada · France · India',tags:['5 products','Mobile · Web · PWA','Approvals 2 weeks → 3–4 days']}};
+const cs=Object.fromEntries(cases.map(c=>[c.id,c]));
+document.getElementById('grid').innerHTML=cases.map(c=>{const k=card[c.id];
+ const th=k.img?`<div class="th"><img src="${k.img}" alt="" loading="lazy"></div>`:`<div class="th t" style="background:${k.bg}"><div><b>${k.big}</b><span>${k.sub}</span></div></div>`;
+ return `<article class="card">${th}<div class="ct"><span class="chip g">${k.badge}</span><h3>${c.t}</h3><p>${c.s}</p><div class="tags">${k.tags.map(t=>`<span class="chip">${t}</span>`).join('')}</div><div class="acts"><button class="go" type="button" data-id="${c.id}">Read case study →</button>${c.link?`<a class="btn d demo" href="${c.link[0]}" target="_blank" rel="noopener noreferrer">${c.link[1]} ↗</a>`:''}</div></div></article>`}).join('');
+const dlg=document.getElementById('dlg'),dc=document.getElementById('dc');
+function render(c,i){
+ const gal=c.imgs?`<div class="gal">${c.imgs.map(g=>`<figure${g[2]?' class="w"':''}><a href="${g[0].includes('/')?g[0]:M+g[0]+'.jpg'}"><img src="${g[0].includes('/')?g[0]:M+g[0]+'.jpg'}" alt="${g[1]}" loading="lazy"></a><figcaption>${g[1]}</figcaption></figure>`).join('')}</div>`:'';
+ const cover=c.img?`<img class="cover" src="assets/${c.img}" alt="${c.alt}">`:'';
+ const p=cases[i-1],n=cases[i+1];
+ return `<article class="case"><p class="note">Case study ${i+1} of ${cases.length}</p><h2>${c.t}</h2><p class="sub">${c.s}</p>${c.link?`<a class="btn d" href="${c.link[0]}" target="_blank" rel="noopener noreferrer">${c.link[1]} ↗</a>`:''}
+<dl class="meta">${c.meta.map(m=>`<div><dt>${m[0]}</dt><dd>${m[1]}</dd></div>`).join('')}</dl>
+<div class="tldr">${c.tl.map(t=>`<div><h3>${t[0]}</h3><p>${t[1]}</p></div>`).join('')}</div>
+${cover}${c.viz||''}${gal}
+<div class="body">${c.sec.map(s=>`<h3>${s[0]}</h3><div>${s[1]}</div>`).join('')}<h3>What I learned</h3><div><p>${c.learn}</p></div></div>
+<div class="next">${p?`<button class="btn l" data-id="${p.id}" type="button">← ${p.t}</button>`:'<span></span>'}${n?`<button class="btn" data-id="${n.id}" type="button">Next: ${n.t} →</button>`:''}</div></article>`}
+function openCase(id,push){const c=cs[id];if(!c)return;const i=cases.indexOf(c);document.getElementById('dt').textContent=c.t;dc.innerHTML=render(c,i);if(!dlg.open)dlg.showModal();dlg.scrollTop=0;if(push)history.replaceState(null,'','#'+id)}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(b)openCase(b.dataset.id,true)});
+document.getElementById('x').onclick=()=>dlg.close();
+dlg.addEventListener('close',()=>history.replaceState(null,'',location.pathname));
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+if(cs[location.hash.slice(1)])openCase(location.hash.slice(1));
+
+// Subtle reveal-on-scroll motion; content remains visible when motion is reduced.
+(() => {
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const targets = document.querySelectorAll('.about, .hats > div, .how > div, .sec-h, .sec-p, .banks, .card, .exp > div, .skills, .contact h2, .contact p');
+  targets.forEach((el, i) => {
+    el.classList.add('reveal');
+    if (el.classList.contains('card')) el.style.transitionDelay = `${(i % 4) * 70}ms`;
+  });
+  if (reduce || !('IntersectionObserver' in window)) {
+    targets.forEach(el => el.classList.add('in-view'));
+    return;
+  }
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in-view');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {threshold: 0.12, rootMargin: '0px 0px -35px 0px'});
+  targets.forEach(el => observer.observe(el));
+})();
+
+</script>
+</body>
+</html>
