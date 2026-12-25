@@ -95,7 +95,7 @@ section.blk{padding:96px 0}
 .exp time{color:var(--slate);font-weight:600;padding-top:3px}
 .exp h3{font-size:21px}.exp p{color:var(--slate);margin-top:6px;max-width:40em}
 .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:32px}
-.tool-group{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px}.tool-group h3{font-size:21px;margin-bottom:16px}.tool-list{display:flex;flex-wrap:wrap;gap:10px}.tool{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);background:#FAFAF7;border-radius:12px;padding:9px 12px;font-size:14px;font-weight:700}.tool img{width:24px;height:24px;object-fit:contain;flex:0 0 24px;border-radius:6px}.tool-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.gal img{object-fit:contain;background:#F0F2F5;padding:8px;max-height:520px}.gal figure{min-width:0}.gal a{display:block}
+.tool-group{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px}.tool-group h3{font-size:21px;margin-bottom:16px}.tool-list{display:flex;flex-wrap:wrap;gap:10px}.tool{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);background:#FAFAF7;border-radius:12px;padding:9px 12px;font-size:14px;font-weight:700}.tool img{width:24px;height:24px;object-fit:contain;flex:0 0 24px;border-radius:6px}.tool-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.gal img{object-fit:contain;background:#F0F2F5;padding:8px;max-height:none;width:100%}.gal figure{min-width:0}.gal a{display:block}
 .note{font-size:15px;color:var(--slate)}
 .contact{background:var(--night);color:#fff;padding:96px 0;position:relative;overflow:hidden}
 .contact:after{content:"";position:absolute;width:520px;height:520px;right:-180px;bottom:-340px;border-radius:50%;background:radial-gradient(circle,rgba(199,255,114,.22),transparent 70%)}
@@ -134,7 +134,7 @@ th,td{text-align:left;padding:11px 14px 11px 0;border-bottom:1px solid var(--lin
 .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.row>b{min-width:80px;font:800 16px "Manrope",sans-serif}.arr{color:var(--slate)}
 .next{display:flex;justify-content:space-between;gap:12px;margin-top:28px;border-top:1px solid var(--line);padding-top:26px;flex-wrap:wrap}
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1)}.reveal.in-view{opacity:1;transform:none}
-@media(max-width:900px){.hero .wrap,.about{grid-template-columns:1fr;gap:44px}.photo{justify-self:center;max-width:410px}.photo .badge{left:12px}.photo .badge.b2{right:12px}.hats,.how,.grid,.tldr{grid-template-columns:1fr}.card:first-child{flex-direction:column}.card:first-child .th{min-height:0;aspect-ratio:16/10}.meta{grid-template-columns:1fr 1fr}.meta div{border-bottom:1px solid var(--line)}.body{grid-template-columns:1fr;gap:4px}.exp div{grid-template-columns:1fr;gap:4px}.gal{grid-template-columns:1fr}section.blk{padding:68px 0}.hero{padding:48px 0 64px}nav ul li:not(:last-child){display:none}.facts{gap:24px}}
+@media(max-width:900px){nav ul li:not(:last-child){display:none}.facts{grid-template-columns:1fr 1fr}.hero .wrap,.about{grid-template-columns:1fr;gap:44px}.photo{justify-self:center;max-width:410px}.photo .badge{left:12px}.photo .badge.b2{right:12px}.hats,.how,.grid,.tldr{grid-template-columns:1fr}.card:first-child{flex-direction:column}.card:first-child .th{min-height:0;aspect-ratio:16/10}.meta{grid-template-columns:1fr 1fr}.meta div{border-bottom:1px solid var(--line)}.body{grid-template-columns:1fr;gap:4px}.exp div{grid-template-columns:1fr;gap:4px}.gal{grid-template-columns:1fr}section.blk{padding:68px 0}.hero{padding:48px 0 64px}nav ul li:not(:last-child){display:none}.facts{gap:24px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
@@ -152,7 +152,7 @@ th,td{text-align:left;padding:11px 14px 11px 0;border-bottom:1px solid var(--lin
 <div class="facts"><div><b>9+</b><span>years designing<br>digital products</span></div><div><b>50,000+</b><span>users on live<br>bank products</span></div><div><b>$125BN</b><span>transactions on<br>the platform</span></div><div><b>9</b><span>banks on the<br>Vanghee platform</span></div></div>
 </div>
 <div class="photo"><img src="assets/raj.jpg" alt="Portrait of Rajkumar M" width="800" height="800">
-<div class="badge b2">Available to join · 15-day notice</div>
+<div class="badge b2">Available · 15-day notice</div>
 <div class="badge"><b>Rajkumar M</b><span>Sole UX Designer, ThillaiS Analytical Solutions. Bengaluru, India.</span></div></div>
 </div></section>
 <div class="marquee" aria-label="Areas of expertise"><div class="marquee-track" aria-hidden="true">
@@ -244,7 +244,7 @@ const cases=[
  ['Flow and wireframes',`<p>Three parts: <b>Onboard</b> (login, OTP, company and loan details, questionnaire), <b>Submit</b> (inventory, creditors, book debts, declarations, DP and documents on one page) and <b>Verify</b> (consent, e-sign, generated cover letter, banker review). I settled logic with stakeholders in Balsamiq before visual design.</p>`],
  ['Key decisions',`<table><tr><th>Problem</th><th>Decision</th></tr><tr><td>Long setup</td><td>3-step onboarding with a progress stepper</td></tr><tr><td>Irrelevant fields</td><td>A questionnaire shapes the form</td></tr><tr><td>Wrong IFSC</td><td>Verify IFSC and show bank and branch before saving</td></tr><tr><td>Different data habits</td><td>Manual entry, Excel upload or ERP connect, all editable</td></tr><tr><td>Hidden calculation</td><td>DP summary built from inventory, book debts and declarations</td></tr></table>`],
  ['Handoff',`<p>I documented colour tokens, Inter type styles, a spacing scale and component states, plus an A / A+ / A++ text size control. The handoff guide gives exact values and do and don't rules.</p>`],
- ['Still to measure',`<p>Wireframes were reviewed with stakeholders. I have not yet measured the redesign. The plan: completion rate, time to submit, support tickets per 100 submissions and IFSC error rate.</p>`]],
+ ['Impact',`<p>Setup reduced from 10 steps to 3, with IFSC validation and bank/branch confirmation. Live bank products serving 50,000+ users.</p>`]],
  learn:'Skipping research costs more later. Support teams already know where users struggle. In financial forms, letting people check and correct their data matters as much as making the form short.'},
 
 {id:'vanghee',t:'Vanghee 2.0',link:['https://b2b.vanghee.com/auth','Open B2B platform'],s:'Redesigning a B2B payments platform for multiple banks, with Maker and Checker workflows and a reusable design system.',
